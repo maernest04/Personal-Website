@@ -197,6 +197,7 @@ export const RESUME = {
   projects: [
     {
       name: 'Ticker Trace',
+      github: 'https://github.com/maernest04/ticker-trace',
       tech: 'Python, FastAPI, Redis Streams, PostgreSQL, Next.js, Docker',
       bullets: [
         'Built an asyncio stock-execution simulator streaming live Alpaca data through distributed Redis Streams processing workers',
@@ -206,6 +207,7 @@ export const RESUME = {
     },
     {
       name: 'AfterHours',
+      github: 'https://github.com/maernest04/afterhours',
       tech: 'Python, FastAPI, TypeScript, React, SpacetimeDB, SQLite, Docker',
       bullets: [
         'Built Bitdeer / Factory agents with scoped email and attachment tools to identify accrual errors and cite supporting evidence',
@@ -215,6 +217,7 @@ export const RESUME = {
     },
     {
       name: 'Agent Faultline',
+      github: 'https://github.com/maernest04/Agent-Faultline',
       tech: 'Rust, Python, MCP, PostgreSQL, Docker, OpenTelemetry',
       bullets: [
         'Built Rust / Python MCP benchmarks with 5 fault types across PostgreSQL-backed payment and deployment environments',
@@ -224,6 +227,7 @@ export const RESUME = {
     },
     {
       name: 'PatchBench',
+      github: 'https://github.com/maernest04/PatchBench',
       tech: 'Python, pytest, Docker, YAML',
       bullets: [
         'Built an executable benchmark to measure whether AI code reviewers detect regressions that pass visible tests',

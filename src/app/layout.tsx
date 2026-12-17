@@ -16,14 +16,13 @@ const geistMono = Geist_Mono({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  themeColor: "#1e3d30",
+  themeColor: "#102a20",
 };
 
 export const metadata: Metadata = {
-  title: "Ernest Ma | Mahjong Portfolio",
+  title: "Ernest Ma | Software Engineer",
   description:
-    "Interactive Hong Kong-style mahjong-themed portfolio of Ernest Ma — Software Engineer & Computer Engineering student at SJSU. Draw tiles to explore my projects, skills, and experience.",
+    "Explore Ernest Ma’s software engineering projects, experience, and technical skills.",
   keywords: [
     "Ernest Ma",
     "portfolio",
@@ -31,23 +30,21 @@ export const metadata: Metadata = {
     "mahjong",
     "SJSU",
     "computer engineering",
-    "interactive portfolio",
-    "3D portfolio",
   ],
   authors: [{ name: "Ernest Ma" }],
   creator: "Ernest Ma",
   openGraph: {
-    title: "Ernest Ma | Mahjong Portfolio",
+    title: "Ernest Ma | Software Engineer",
     description:
-      "Draw tiles, explore projects, and discover my story — all at the mahjong table. An interactive 3D portfolio experience.",
+      "Explore Ernest Ma’s software engineering projects, experience, and technical skills.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ernest Ma | Mahjong Portfolio",
+    title: "Ernest Ma | Software Engineer",
     description:
-      "An interactive Hong Kong mahjong-themed portfolio. Draw tiles to explore.",
+      "Explore Ernest Ma’s software engineering projects, experience, and technical skills.",
   },
   robots: {
     index: true,
